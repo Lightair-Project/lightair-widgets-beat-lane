@@ -1,0 +1,6 @@
+{
+ "description": "A rhythm-game set: alerts as notes landing on a lane with a judgement word, a combo counter fed by chat emotes, chat, recent events, a goal, a countdown, a ticker, socials, now playing and an audio visualiser, in neon lanes on dark plates.",
+ "links": {
+  "source": "https://github.com/Lightair-Project/lightair-widgets-beat-lane"
+ }
+}
