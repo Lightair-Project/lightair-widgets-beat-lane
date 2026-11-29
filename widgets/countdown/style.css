@@ -1,0 +1,35 @@
+@font-face{font-family:'Chakra Petch';src:url(fonts/chakra-petch-600-latin.woff) format('woff');font-weight:600;font-style:normal;font-display:block}
+@font-face{font-family:'Chakra Petch';src:url(fonts/chakra-petch-700-latin.woff) format('woff');font-weight:700;font-style:normal;font-display:block}
+@font-face{font-family:'Barlow Semi Condensed';src:url(fonts/barlow-semi-condensed-600-latin.woff) format('woff');font-weight:600;font-style:normal;font-display:block}
+/* The packs' shared base, put in front of every widget's own style.css when a pack is built. */
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: transparent; overflow: hidden; }
+body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+img.emote { display: inline-block; vertical-align: middle; }
+/* Reduce motion (the widget's setting, or the computer's): entrances become short fades, and
+   nothing loops. A widget's own CSS can refine this under .reduce-motion. */
+.reduce-motion *, .reduce-motion *::before, .reduce-motion *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 160ms !important;
+}
+
+/* Beat Lane: dark plates with chamfered corners and a four-lane stripe, Chakra Petch and Barlow Semi Condensed. */
+.w { box-sizing: border-box; position: relative; overflow: hidden; font-family: 'Barlow Semi Condensed', sans-serif; font-weight: 600; color: #F4F6FF; line-height: 1.1; font-size: calc(26px * var(--fs)); }
+.pl { position: relative; background: var(--plate); clip-path: polygon(0 0, calc(100% - 14px) 0, 100% 14px, 100% 100%, 14px 100%, 0 calc(100% - 14px)); }
+.pl::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 5px; background: linear-gradient(90deg, var(--l1) 0 25%, var(--l2) 25% 50%, var(--l3) 50% 75%, var(--l4) 75% 100%); }
+.dp { font-family: 'Chakra Petch', sans-serif; font-weight: 700; letter-spacing: .02em; }
+.tg { font-family: 'Chakra Petch', sans-serif; font-weight: 600; font-size: calc(18px * var(--fs)); letter-spacing: .16em; text-transform: uppercase; }
+.gl { text-shadow: 0 0 calc(var(--g) * 1px) currentColor; }
+.cl { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.ic { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+@keyframes pulse { 50% { opacity: .45; } }
+@keyframes fadeup { from { transform: translateY(12px); opacity: 0; } to { transform: none; opacity: 1; } }
+
+.wrap { position: absolute; inset: 0; padding: 8px; }
+.box { height: 144px; padding: 12px 28px 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; }
+.dg { font-size: calc(84px * var(--fs)); line-height: 1; color: #fff; text-shadow: 0 0 calc(var(--g) * 1.6px) var(--ac); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.dg.long { font-size: calc(64px * var(--fs)); }
+.dg.done { font-size: calc(40px * var(--fs)); }
+.bt { display: flex; gap: 8px; width: 100%; }
+.bt i { flex: 1; height: 8px; }

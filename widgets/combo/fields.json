@@ -1,0 +1,109 @@
+{
+ "breakSeconds": {
+  "type": "number",
+  "label": "Combo breaks after (seconds without an emote, 0: never)",
+  "value": 12,
+  "min": 0,
+  "max": 300,
+  "group": "Combo"
+ },
+ "perMessage": {
+  "type": "number",
+  "label": "Most emotes counted from one message",
+  "value": 3,
+  "min": 1,
+  "max": 10,
+  "group": "Combo"
+ },
+ "bestLabel": {
+  "type": "text",
+  "label": "Best score label",
+  "value": "Best",
+  "group": "Combo"
+ },
+ "comboLabel": {
+  "type": "text",
+  "label": "Combo label",
+  "value": "Combo",
+  "group": "Combo"
+ },
+ "reset": {
+  "type": "button",
+  "label": "Reset the combo and best",
+  "group": "Combo"
+ },
+ "palette": {
+  "type": "dropdown",
+  "label": "Lane colours",
+  "value": "neon",
+  "options": {
+   "neon": "Neon",
+   "sunrise": "Sunrise",
+   "arcade": "Arcade"
+  },
+  "group": "Look"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Accent (numbers and glow)",
+  "value": "#FFD23F",
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 130,
+  "step": 5,
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 92,
+  "min": 40,
+  "max": 100,
+  "step": 1,
+  "group": "Look"
+ },
+ "glow": {
+  "type": "slider",
+  "label": "Glow",
+  "value": 10,
+  "min": 0,
+  "max": 24,
+  "step": 1,
+  "group": "Look"
+ },
+ "wordPerfect": {
+  "type": "text",
+  "label": "Perfect",
+  "value": "Perfect",
+  "group": "Judgement words"
+ },
+ "wordGreat": {
+  "type": "text",
+  "label": "Great",
+  "value": "Great",
+  "group": "Judgement words"
+ },
+ "wordGood": {
+  "type": "text",
+  "label": "Good",
+  "value": "Good",
+  "group": "Judgement words"
+ },
+ "wordMiss": {
+  "type": "text",
+  "label": "Miss",
+  "value": "Miss",
+  "group": "Judgement words"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}

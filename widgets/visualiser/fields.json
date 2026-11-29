@@ -1,0 +1,85 @@
+{
+ "gain": {
+  "type": "slider",
+  "label": "Sensitivity",
+  "value": 1,
+  "min": 0.3,
+  "max": 3,
+  "step": 0.1,
+  "group": "Visualiser"
+ },
+ "palette": {
+  "type": "dropdown",
+  "label": "Lane colours",
+  "value": "neon",
+  "options": {
+   "neon": "Neon",
+   "sunrise": "Sunrise",
+   "arcade": "Arcade"
+  },
+  "group": "Look"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Accent (numbers and glow)",
+  "value": "#FFD23F",
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 130,
+  "step": 5,
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 92,
+  "min": 40,
+  "max": 100,
+  "step": 1,
+  "group": "Look"
+ },
+ "glow": {
+  "type": "slider",
+  "label": "Glow",
+  "value": 10,
+  "min": 0,
+  "max": 24,
+  "step": 1,
+  "group": "Look"
+ },
+ "wordPerfect": {
+  "type": "text",
+  "label": "Perfect",
+  "value": "Perfect",
+  "group": "Judgement words"
+ },
+ "wordGreat": {
+  "type": "text",
+  "label": "Great",
+  "value": "Great",
+  "group": "Judgement words"
+ },
+ "wordGood": {
+  "type": "text",
+  "label": "Good",
+  "value": "Good",
+  "group": "Judgement words"
+ },
+ "wordMiss": {
+  "type": "text",
+  "label": "Miss",
+  "value": "Miss",
+  "group": "Judgement words"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}
